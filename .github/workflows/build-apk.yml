@@ -26,6 +26,7 @@ jobs:
           cp pubspec.yaml build_shell/pubspec.yaml
           rm -rf build_shell/lib build_shell/test
           cp -r lib build_shell/lib
+          cp -r assets build_shell/assets
 
       - name: Build release APK
         working-directory: build_shell
